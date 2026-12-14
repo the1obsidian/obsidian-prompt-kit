@@ -1,0 +1,133 @@
+OBSIDIAN  /  CONSISTENT CHARACTER PROMPTS
+
+Choose one start frame for @image1. Keep @image2, @image3 and @image4 in the same order for every scene.
+
+@image1    Approved first frame for this shot
+@image2    Front view
+@image3    Side view
+@image4    Full body
+
+The tutorial shows the reference order at 3:38, the five-part formula at 3:51 and the four-beat landing at 4:23.
+
+
+01  /  ROOFTOP TURN
+
+CHARACTER / REFERENCE LOCK
+Use @image2 for the front of the helmet, @image3 for its profile and @image4 for the full silhouette. Obsidian wears a full helmet, black segmented armor and an intact black cape. His eyes glow blue. Keep his proportions and armor design identical to the references.
+
+START FRAME
+Begin exactly from @image1. Match the rooftop, framing, light and starting pose.
+
+SUBJECT
+Obsidian in black segmented armor.
+
+PLACE
+A neon rooftop above the city at night.
+
+ACTION
+He turns toward the camera. His cape follows the turn.
+
+CAMERA
+Push in slowly toward his helmet.
+
+LOOK
+Cinematic anime with fine film grain, cool rim light and a deep blue night sky.
+
+GLOBAL MOTION CONTRACT
+Keep the shot continuous. The shoulders follow the head and the fabric trails the shoulders. Carry the motion through the cut.
+
+BEAT 01
+Obsidian turns to face the camera.
+
+END FRAME
+His blue eyes face the lens as the last fold of the cape settles.
+
+HARD RULES
+One turn. One slow push-in. Keep the helmet on. No redesign, duplicate character, pose reset or camera orbit. No text or music.
+
+
+02  /  RAINY STREET LANDING
+
+CHARACTER / REFERENCE LOCK
+Use @image2 for the front of the helmet, @image3 for its profile and @image4 for the full silhouette. Obsidian wears a full helmet, black segmented armor and an intact black cape. His eyes glow blue. Keep his proportions and armor design identical to the references.
+
+START FRAME
+Begin exactly from @image1. Obsidian is already descending between the buildings. Match his position, the spread of his cape and the upward camera angle.
+
+SUBJECT
+Obsidian in black segmented armor.
+
+PLACE
+A rain-soaked city street at night, with neon reflected in the pavement.
+
+ACTION
+Obsidian lands in a low crouch.
+
+CAMERA
+From street level, follow his descent with one smooth downward tilt.
+
+LOOK
+Cinematic anime with fine film grain, blue rim light, violet reflections and visible rain.
+
+GLOBAL MOTION CONTRACT
+One continuous landing. Each beat carries its momentum into the next. Let the cape respond to air resistance and the water respond to contact.
+
+BEAT 01  /  0.0–0.7 s
+Obsidian drops toward the street, his cape trailing above him.
+
+BEAT 02  /  0.7–1.0 s
+He reaches down to brace for impact.
+
+BEAT 03  /  1.0–2.2 s
+He absorbs the landing in a low crouch, sending a sheet of water outward.
+
+BEAT 04  /  2.2–5.0 s
+He lifts his gaze through the falling spray.
+
+END FRAME
+His blue eyes face the camera, his hand planted on wet pavement and his cape settling behind him.
+
+HARD RULES
+One action per beat. One camera move. Keep the helmet on. No cuts, sliding, duplicate bodies, resets or costume changes. No text or music.
+
+
+03  /  REUSABLE TEMPLATE
+
+CHARACTER / REFERENCE LOCK
+Match @image2, @image3 and @image4. [Paste the same character paragraph each time.]
+
+START FRAME
+Begin exactly from @image1. [Describe the opening pose, position and light.]
+
+SUBJECT
+[Who is in the shot?]
+
+PLACE
+[Where and when does it happen?]
+
+ACTION
+[Choose one main action.]
+
+CAMERA
+[Choose one camera move.]
+
+LOOK
+[Keep the visual style consistent.]
+
+GLOBAL MOTION CONTRACT
+[Describe what is already moving and how the motion carries through the shot.]
+
+BEATS
+01  [Start the action.]
+02  [Continue the movement.]
+03  [Show the key change or contact.]
+04  [Carry the result into the final pose.]
+
+END FRAME
+[Describe the exact pose and composition that lead into the next shot.]
+
+HARD RULES
+[State the details that must stay fixed.]
+
+CONTINUITY CHECK
+Compare the helmet, eye color, armor plates, cape and silhouette side by side. If a detail drifts, retry that shot with the same first frame and a clearer view of the detail.
